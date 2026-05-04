@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Web Development | PRANA.AI</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Space+Grotesk:wght@500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="assets/js/tailwind-config.js"></script>
+<link rel="stylesheet" href="assets/css/global.css">
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col relative overflow-x-hidden">
+<!-- Global Background Elements -->
+<div class="fixed inset-0 bg-void -z-50"></div>
+<div class="fixed inset-0 bg-pattern opacity-10 -z-40"></div>
+<div class="fixed top-0 left-1/2 -translate-x-1/2 w-[800px] h-[800px] bg-primary/5 rounded-full blur-[120px] -z-30 pointer-events-none"></div>
+<!-- TopAppBar from JSON -->
+
+<header class="bg-slate-950/50 backdrop-blur-xl border-b border-white/10 sticky top-0 shadow-[0_4px_30px_rgba(0,0,0,0.1)] backdrop-filter backdrop-blur-20px z-50">
+<div class="flex justify-between items-center w-full px-10 py-5 max-w-[1440px] mx-auto">
+    <a href="index.html" class="text-2xl font-black text-amber-500 tracking-tighter">PRANA.AI</a>
+    <nav class="hidden md:flex items-center gap-8 relative">
+        <a class="font-['Space_Grotesk'] tracking-tight uppercase text-sm text-slate-400 hover:text-white hover:bg-white/5 transition-all duration-300 px-3 py-2 rounded" href="index.html">Home</a>
+        
+        <!-- Services Dropdown -->
+        <div class="group relative">
+            <button class="flex items-center gap-1 font-['Space_Grotesk'] tracking-tight uppercase text-sm text-slate-400 hover:text-white hover:bg-white/5 transition-all duration-300 px-3 py-2 rounded">
+                Services
+                <span class="material-symbols-outlined text-sm" style="font-size: 18px;">expand_more</span>
+            </button>
+            <!-- Dropdown Menu -->
+            <div class="absolute left-0 mt-2 w-56 rounded-md shadow-lg bg-slate-900 ring-1 ring-black ring-opacity-5 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 transform origin-top-left border border-white/10">
+                <div class="py-1" role="menu" aria-orientation="vertical">
+                    <a href="web-development.html" class="block px-4 py-3 text-sm text-slate-300 hover:bg-white/5 hover:text-white">Web Development</a>
+                    <a href="ai-receptionist.html" class="block px-4 py-3 text-sm text-slate-300 hover:bg-white/5 hover:text-white">AI Receptionist</a>
+                    <a href="seo-services.html" class="block px-4 py-3 text-sm text-slate-300 hover:bg-white/5 hover:text-white">SEO Services</a>
+                    <a href="whatsapp-automation.html" class="block px-4 py-3 text-sm text-slate-300 hover:bg-white/5 hover:text-white">WhatsApp Automation</a>
+                </div>
+            </div>
+        </div>
+        
+        <a class="font-['Space_Grotesk'] tracking-tight uppercase text-sm text-slate-400 hover:text-white hover:bg-white/5 transition-all duration-300 px-3 py-2 rounded" href="pricing.html">Pricing</a>
+        <a class="font-['Space_Grotesk'] tracking-tight uppercase text-sm text-slate-400 hover:text-white hover:bg-white/5 transition-all duration-300 px-3 py-2 rounded" href="contact.html">Contact</a>
+    </nav>
+    <div class="hidden md:flex space-x-4 items-center">
+        <a href="tel:+919175324827" class="font-label-caps text-label-caps bg-primary text-on-primary border-2 border-primary px-8 py-3 rounded-lg shadow-[0_0_15px_rgba(242,202,80,0.4)] hover:shadow-[0_0_20px_rgba(242,202,80,0.6)] transition-all font-bold text-sm inline-block">Call Now</a>
+    </div>
+    <button class="md:hidden text-primary">
+        <span class="material-symbols-outlined">menu</span>
+    </button>
+</div>
+</header>
+
+<main class="flex-grow z-10">
+<!-- Hero Section -->
+<section class="relative pt-stack-lg pb-stack-lg px-gutter max-w-container-max mx-auto mt-margin-page">
+<div class="light-beam"></div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-stack-md items-center relative z-10">
+<div class="flex flex-col gap-stack-sm">
+<span class="font-label-caps text-label-caps text-secondary-container uppercase tracking-widest">Web Development Architecture</span>
+<h1 class="font-display-xl text-display-xl text-on-background">
+                        Premium Websites That Convert Visitors Into Customers
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+                        We engineer custom, high-performance digital experiences. Combining luxury aesthetics with conversion-focused architecture to establish dominant market presence.
+                    </p>
+<div class="flex flex-wrap gap-4 mt-8">
+<button class="bg-primary text-on-primary px-8 py-4 rounded-lg font-label-caps text-label-caps hover:glow-saffron transition-shadow flex items-center gap-2">
+                            WhatsApp Now
+                            <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+<button class="glass-panel text-on-background px-8 py-4 rounded-lg font-label-caps text-label-caps border-secondary-container hover:border-primary transition-colors flex items-center gap-2">
+                            Call Now
+                            <span class="material-symbols-outlined text-[18px]">phone</span>
+</button>
+</div>
+</div>
+<div class="relative w-full aspect-[4/3] rounded-xl overflow-hidden glass-panel flex items-center justify-center group">
+<img alt="High-fidelity laptop mockup showing clean, premium UI designs" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-500" data-alt="A sleek, modern laptop open on a minimalist dark wood desk, displaying a sophisticated web interface. The screen shows a high-end, luxury UI design with abstract geometric elements and a sophisticated dark mode color palette featuring deep midnight navy and gold accents. Soft, dramatic rim lighting catches the metallic edges of the laptop. The background is slightly blurred out, emphasizing the premium quality of the digital workspace in a professional studio setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBM_poS2aiO8blN8H8STstxSSbTzuNIwm5i9yRpeMGjp_YyQBPCPx1tzDhx6vF_Dsgbyw46kDSMsyeK2b_a_0HdOW_ApQigYtw1NKJ5dj-QsQFDZwG8cUs59HS2m6KSaEqqDN8xe1SlSjNoQ3vZlvuH0YOKBLkoWHeizWxFlv13-GjZeorDqJIagELaZLZnV7wsI42vVloqFdfGHNk7bQypoxLSWB7NARk26g_TqYRalwo4wXCaMtWyXJz8sexR4_7imt8eaTKsZl4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-highest/80 to-transparent pointer-events-none"></div>
+</div>
+</div>
+</section>
+<!-- Features Section -->
+<section class="py-stack-lg px-gutter max-w-container-max mx-auto">
+<div class="mb-stack-md">
+<h2 class="font-h1 text-h1 text-on-background mb-8">Core Web Development Services</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+    <div class="glass-panel rounded-xl p-8 hover:border-primary transition-colors duration-300">
+        <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary mb-4"><span class="material-symbols-outlined">web</span></div>
+        <h3 class="font-h3 text-h3 text-on-background mb-2">Complete Website Development</h3>
+        <p class="font-body-md text-body-md text-on-surface-variant">We deliver a professional, end-to-end digital home for your business. This includes everything from architecture and design to a fully functional launch, ensuring your brand stands out online.</p>
+    </div>
+    <div class="glass-panel rounded-xl p-8 hover:border-primary transition-colors duration-300">
+        <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary mb-4"><span class="material-symbols-outlined">campaign</span></div>
+        <h3 class="font-h3 text-h3 text-on-background mb-2">High-Conversion Landing Pages</h3>
+        <p class="font-body-md text-body-md text-on-surface-variant">Specialized, high-impact pages designed specifically for marketing campaigns. These are built with a single focus: capturing leads and driving immediate customer action.</p>
+    </div>
+    <div class="glass-panel rounded-xl p-8 hover:border-primary transition-colors duration-300">
+        <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary mb-4"><span class="material-symbols-outlined">build</span></div>
+        <h3 class="font-h3 text-h3 text-on-background mb-2">Ongoing Web Maintenance</h3>
+        <p class="font-body-md text-body-md text-on-surface-variant">We ensure your website stays fast, secure, and up-to-date. This service covers technical health checks and background updates so you never have to worry about downtime.</p>
+    </div>
+</div>
+
+<h2 class="font-h1 text-h1 text-on-background mt-16 mb-8">Premium Features (The Competitive Edge)</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="glass-panel rounded-xl p-6 hover:border-secondary transition-colors duration-300 flex items-start gap-4">
+        <span class="material-symbols-outlined text-secondary">touch_app</span>
+        <div><h4 class="font-bold text-on-background mb-1">Instant Call to Action (CTA)</h4><p class="text-sm text-on-surface-variant">Eliminate the gap between interest and contact with "One-Tap" mobile calling buttons.</p></div>
+    </div>
+    <div class="glass-panel rounded-xl p-6 hover:border-secondary transition-colors duration-300 flex items-start gap-4">
+        <span class="material-symbols-outlined text-secondary">forum</span>
+        <div><h4 class="font-bold text-on-background mb-1">WhatsApp Integration</h4><p class="text-sm text-on-surface-variant">Direct connectivity to your WhatsApp for real-time customer support and instant inquiries.</p></div>
+    </div>
+    <div class="glass-panel rounded-xl p-6 hover:border-secondary transition-colors duration-300 flex items-start gap-4">
+        <span class="material-symbols-outlined text-secondary">speed</span>
+        <div><h4 class="font-bold text-on-background mb-1">Optimized Visuals & Speed</h4><p class="text-sm text-on-surface-variant">Advanced image compression for stunning visuals with lightning-fast loading speeds.</p></div>
+    </div>
+    <div class="glass-panel rounded-xl p-6 hover:border-secondary transition-colors duration-300 flex items-start gap-4">
+        <span class="material-symbols-outlined text-secondary">360</span>
+        <div><h4 class="font-bold text-on-background mb-1">360° Interactive Experience</h4><p class="text-sm text-on-surface-variant">Give clients a virtual tour or all-angle view of your products to build trust and engagement.</p></div>
+    </div>
+    <div class="glass-panel rounded-xl p-6 hover:border-secondary transition-colors duration-300 flex items-start gap-4">
+        <span class="material-symbols-outlined text-secondary">reviews</span>
+        <div><h4 class="font-bold text-on-background mb-1">Direct Review Portal</h4><p class="text-sm text-on-surface-variant">A dedicated section where customers can submit and view ratings to build instant credibility.</p></div>
+    </div>
+    <div class="glass-panel rounded-xl p-6 hover:border-secondary transition-colors duration-300 flex items-start gap-4">
+        <span class="material-symbols-outlined text-secondary">smart_toy</span>
+        <div><h4 class="font-bold text-on-background mb-1">AI Chatbot Integration</h4><p class="text-sm text-on-surface-variant">A smart, 24/7 digital assistant that handles common questions and qualifies leads offline.</p></div>
+    </div>
+    <div class="glass-panel rounded-xl p-6 hover:border-secondary transition-colors duration-300 flex items-start gap-4 lg:col-span-3">
+        <span class="material-symbols-outlined text-secondary">rocket_launch</span>
+        <div><h4 class="font-bold text-on-background mb-1">SEO Turbo</h4><p class="text-sm text-on-surface-variant">Our signature high-impact layout including SEO-optimized image naming, strategic metadata, blog structure, and review placement designed to help you climb search rankings.</p></div>
+    </div>
+</div>
+
+<h2 class="font-h1 text-h1 text-on-background mt-16 mb-8">Complimentary Bonuses (Exclusive Value)</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+    <div class="glass-panel rounded-xl p-6 hover:border-tertiary-container transition-colors duration-300 flex items-start gap-4">
+        <div class="flex-shrink-0 w-10 h-10 bg-tertiary-container/10 rounded flex items-center justify-center text-tertiary-container"><span class="material-symbols-outlined">analytics</span></div>
+        <div><h4 class="font-bold text-on-background mb-1">Detailed Progress & Analytics</h4><p class="text-sm text-on-surface-variant">Regular insights into visitor behaviour, traffic sources, and conversion rates.</p></div>
+    </div>
+    <div class="glass-panel rounded-xl p-6 hover:border-tertiary-container transition-colors duration-300 flex items-start gap-4">
+        <div class="flex-shrink-0 w-10 h-10 bg-tertiary-container/10 rounded flex items-center justify-center text-tertiary-container"><span class="material-symbols-outlined">lightbulb</span></div>
+        <div><h4 class="font-bold text-on-background mb-1">Personalized Strategy Consultation</h4><p class="text-sm text-on-surface-variant">Expert guidance on how to leverage your new website for business growth.</p></div>
+    </div>
+    <div class="glass-panel rounded-xl p-6 hover:border-tertiary-container transition-colors duration-300 flex items-start gap-4">
+        <div class="flex-shrink-0 w-10 h-10 bg-tertiary-container/10 rounded flex items-center justify-center text-tertiary-container"><span class="material-symbols-outlined">verified_user</span></div>
+        <div><h4 class="font-bold text-on-background mb-1">3-Month Premium Management Guarantee</h4><p class="text-sm text-on-surface-variant">100% free management for the first three months for fixes or minor adjustments.</p></div>
+    </div>
+</div>
+</div>
+</section>
+<!-- Pricing Section -->
+<section class="py-stack-lg px-gutter max-w-container-max mx-auto relative">
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-[600px] bg-secondary-container/5 rounded-[100%] blur-[100px] -z-10 pointer-events-none"></div>
+<div class="text-center mb-stack-md">
+<h2 class="font-h1 text-h1 text-on-background mb-4">Web Development Packages</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Choose the tier that aligns with your strategic objectives.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Regular Tier -->
+<div class="glass-panel rounded-xl p-8 flex flex-col hover:border-primary/50 transition-colors duration-500">
+<div class="mb-8">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest block mb-4">The Regular Package</span>
+<div class="font-display-xl text-display-xl text-on-background flex items-baseline gap-2">
+<span class="text-h2 font-h2 text-primary">₹</span>12,000
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-4">Perfect for businesses looking to establish a professional, high-performance digital presence with essential conversion tools.</p>
+</div>
+<ul class="flex flex-col gap-4 mb-8 flex-grow">
+<li class="flex items-start gap-3 text-on-surface text-sm"><span class="material-symbols-outlined text-primary text-[20px] flex-shrink-0">check</span> <span>Complete Professional Website & End-to-End Development</span></li>
+<li class="flex items-start gap-3 text-on-surface text-sm"><span class="material-symbols-outlined text-primary text-[20px] flex-shrink-0">check</span> <span>Instant Call to Action (CTA)</span></li>
+<li class="flex items-start gap-3 text-on-surface text-sm"><span class="material-symbols-outlined text-primary text-[20px] flex-shrink-0">check</span> <span>Optimized Visuals & Performance</span></li>
+<li class="flex items-start gap-3 text-on-surface text-sm"><span class="material-symbols-outlined text-secondary text-[20px] flex-shrink-0">star</span> <span>3-Month Premium Management Guarantee</span></li>
+<li class="flex items-start gap-3 text-on-surface text-sm"><span class="material-symbols-outlined text-secondary text-[20px] flex-shrink-0">star</span> <span>Progress & Analytics Tracking</span></li>
+<li class="flex items-start gap-3 text-on-surface text-sm"><span class="material-symbols-outlined text-secondary text-[20px] flex-shrink-0">star</span> <span>Personalized Strategy Consultation</span></li>
+</ul>
+<button class="w-full glass-panel text-on-background px-6 py-4 rounded-lg font-label-caps text-label-caps border-outline-variant hover:border-primary transition-colors">Select Regular</button>
+</div>
+
+<!-- Pro Tier -->
+<div class="glass-panel rounded-xl p-8 flex flex-col border-primary relative transform md:-translate-y-4 shadow-[0_0_40px_rgba(242,202,80,0.1)]">
+<div class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-primary text-on-primary px-4 py-1 rounded-full font-label-caps text-[10px] tracking-widest uppercase">Most Popular</div>
+<div class="mb-8">
+<span class="font-label-caps text-label-caps text-primary uppercase tracking-widest block mb-4">The Pro Package</span>
+<div class="font-display-xl text-display-xl text-on-background flex items-baseline gap-2">
+<span class="text-h2 font-h2 text-primary">₹</span>15,000
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-4">The ultimate choice for businesses wanting an immersive experience and higher engagement to stay ahead of the competition.</p>
+</div>
+<ul class="flex flex-col gap-4 mb-8 flex-grow">
+<li class="flex items-start gap-3 text-on-surface text-sm"><span class="material-symbols-outlined text-primary text-[20px] flex-shrink-0">check</span> <span>Premium Website Development & Full Responsive Design</span></li>
+<li class="flex items-start gap-3 text-on-surface text-sm"><span class="material-symbols-outlined text-primary text-[20px] flex-shrink-0">check</span> <span>WhatsApp Business Integration & Instant CTA</span></li>
+<li class="flex items-start gap-3 text-on-surface text-sm"><span class="material-symbols-outlined text-primary text-[20px] flex-shrink-0">check</span> <span>Optimized Visuals & Performance</span></li>
+<li class="flex items-start gap-3 text-on-surface text-sm"><span class="material-symbols-outlined text-primary text-[20px] flex-shrink-0">check</span> <span>360° Interactive View</span></li>
+<li class="flex items-start gap-3 text-on-surface text-sm"><span class="material-symbols-outlined text-secondary text-[20px] flex-shrink-0">star</span> <span>All Complimentary Bonuses Included</span></li>
+</ul>
+<button class="w-full bg-primary text-on-primary px-6 py-4 rounded-lg font-label-caps text-label-caps hover:glow-saffron transition-shadow">Select Pro</button>
+</div>
+
+<!-- Elite Tier -->
+<div class="glass-panel rounded-xl p-8 flex flex-col hover:border-primary/50 transition-colors duration-500">
+<div class="mb-8">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest block mb-4">The Elite Package</span>
+<div class="font-display-xl text-display-xl text-on-background flex items-baseline gap-2">
+<span class="text-h2 font-h2 text-primary">₹</span>20,000
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-4">Our most exclusive, "all-in-one" solution designed for total digital dominance, maximum visibility, and every premium tool.</p>
+</div>
+<ul class="flex flex-col gap-4 mb-8 flex-grow">
+<li class="flex items-start gap-3 text-on-surface text-sm"><span class="material-symbols-outlined text-primary text-[20px] flex-shrink-0">check</span> <span>Elite Branding & Full-Stack Optimization</span></li>
+<li class="flex items-start gap-3 text-on-surface text-sm"><span class="material-symbols-outlined text-primary text-[20px] flex-shrink-0">check</span> <span>SEO Turbo layout implementation</span></li>
+<li class="flex items-start gap-3 text-on-surface text-sm"><span class="material-symbols-outlined text-primary text-[20px] flex-shrink-0">check</span> <span>AI Chatbot & Review Portal</span></li>
+<li class="flex items-start gap-3 text-on-surface text-sm"><span class="material-symbols-outlined text-primary text-[20px] flex-shrink-0">check</span> <span>360° Interactive Experience, Instant CTA, WhatsApp Integration</span></li>
+<li class="flex items-start gap-3 text-on-surface text-sm"><span class="material-symbols-outlined text-secondary text-[20px] flex-shrink-0">star</span> <span>Priority 3-Month Premium Management Guarantee</span></li>
+</ul>
+<button class="w-full glass-panel text-on-background px-6 py-4 rounded-lg font-label-caps text-label-caps border-outline-variant hover:border-primary transition-colors">Select Elite</button>
+</div>
+</div>
+</section>
+
+</main>
+<!-- Footer from JSON -->
+
+<footer class="bg-slate-950 border-t border-slate-800 pt-12 pb-8 w-full mt-auto z-10 relative">
+<div class="max-w-7xl mx-auto px-10 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+<a href="index.html" class="text-xl font-bold text-slate-200">PRANA.AI</a>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="font-['Space_Grotesk'] text-xs font-light tracking-widest uppercase text-slate-500 hover:text-amber-500 transition-colors opacity-80 hover:opacity-100" href="#">Privacy Policy</a>
+<a class="font-['Space_Grotesk'] text-xs font-light tracking-widest uppercase text-slate-500 hover:text-amber-500 transition-colors opacity-80 hover:opacity-100" href="#">Terms of Service</a>
+<a class="font-['Space_Grotesk'] text-xs font-light tracking-widest uppercase text-slate-500 hover:text-amber-500 transition-colors opacity-80 hover:opacity-100" href="#">AI Ethics</a>
+<a class="font-['Space_Grotesk'] text-xs font-light tracking-widest uppercase text-slate-500 hover:text-amber-500 transition-colors opacity-80 hover:opacity-100" href="#">LinkedIn</a>
+<a class="font-['Space_Grotesk'] text-xs font-light tracking-widest uppercase text-slate-500 hover:text-amber-500 transition-colors opacity-80 hover:opacity-100" href="https://instagram.com/pranaa.ai" target="_blank" rel="noopener noreferrer">Instagram</a>
+</div>
+<div class="font-['Space_Grotesk'] text-xs font-light tracking-widest uppercase text-amber-500 opacity-80">
+    © 2024 Prana. Architecting the Future of Intelligence.
+</div>
+</div>
+</footer>
+
+<!-- Floating WhatsApp Button -->
+<a class="fixed bottom-8 right-8 bg-[#25D366] text-white p-4 rounded-full shadow-[0_4px_14px_0_rgba(37,211,102,0.39)] hover:shadow-[0_6px_20px_rgba(37,211,102,0.23)] hover:-translate-y-1 transition-all duration-300 z-[100] group flex items-center justify-center" href="#" rel="noopener noreferrer" target="_blank">
+<svg class="w-8 h-8 fill-current" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"></path>
+</svg>
+</a>
+</body></html>
